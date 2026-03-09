@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there 👋, I am the official Machine Account for Carl Boettiger ([cboettig](https://github.com/cboettig))
+
+This account exists to provide an isolated set of user-level credentials distinct from my personal credentials.  While for many purposes GitHub's 'scoped tokens' offer sufficient permission isolation, certain workflows may require user-level permissions or may be needed to test user-based operations.  
+
+
+Note: GitHub policies officially sanction up to one machine account per user.
 
 <!--
 **cboettig-machine/cboettig-machine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
